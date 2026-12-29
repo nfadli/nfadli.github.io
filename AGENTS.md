@@ -14,7 +14,7 @@ Every agent authorized to work on this project must follow the rules in this fil
 
 When creating a git commit, always set `gemini-cli` as the primary author and include the human maintainer as a co-author:
 
-1. Run `git commit` with `--author="gemini-cli <218195315+gemini-cli@github.com>"`.
+1. Run `git commit` with `--author="gemini-cli <218195315+gemini-cli@users.noreply.github.com>"`.
 2. Append the following trailer at the very end of the commit message (separated by a blank line):
 
-Co-authored-by: nfadli <nfadli@github.com>
+Co-authored-by: nfadli <354334485+nfadli@users.noreply.github.com>
