@@ -7,19 +7,37 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-.direnv
+# Dependencies
 node_modules
+.pnpm-store
+
+# Build outputs and caches
 dist
 dist-ssr
+*.tsbuildinfo
+.vite
+.cache
+coverage
 *.local
 
-# Editor directories and files
+# Environment and Nix
+.direnv
+.env
+.env.*
+!.env.example
+result
+result-*
+
+# Editor and OS files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+._*
+Thumbs.db
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+*~
