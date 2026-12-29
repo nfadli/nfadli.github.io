@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { profile, type ContactLink } from '../data/profile'
 import './Footer.css'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 function ContactIcon({ kind }: { kind: ContactLink['kind'] }) {
   if (kind === 'email') {
     return (
@@ -42,7 +44,6 @@ function ContactIcon({ kind }: { kind: ContactLink['kind'] }) {
 export function Footer() {
   const [copied, setCopied] = useState(false)
   const emailContact = profile.contacts.find((contact) => contact.kind === 'email')
-  const year = new Date().getFullYear()
 
   async function handleCopyEmail() {
     if (!emailContact || !navigator.clipboard) {
@@ -170,7 +171,7 @@ export function Footer() {
 
         <div className="footer-bottom">
           <p className="footer-copy">
-            &copy; {year} {profile.brand}. All rights reserved.
+            &copy; {CURRENT_YEAR} {profile.brand}. All rights reserved.
           </p>
           <a href="#top" className="back-to-top">
             Back to top
