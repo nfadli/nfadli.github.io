@@ -35,6 +35,7 @@
               tailwindcss-language-server
               emmet-language-server
               biome
+              python3
             ];
 
             shellHook = ''

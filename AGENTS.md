@@ -11,6 +11,10 @@ Every agent authorized to work on this project must follow the rules in this fil
 5. **Commit Every Feature**: Make sure to create a Git commit for every completed feature.
 
 ## Git Commit Rules
-Whenever you create a git commit, always append the following trailer at the very end of the commit message (separated by a blank line):
 
-Co-authored-by: gemini-cli <218195315+gemini-cli@github.com>
+When creating a git commit, always set `gemini-cli` as the primary author and include the human maintainer as a co-author:
+
+1. Run `git commit` with `--author="gemini-cli <218195315+gemini-cli@github.com>"`.
+2. Append the following trailer at the very end of the commit message (separated by a blank line):
+
+Co-authored-by: nfadli <nfadli@github.com>
