@@ -3,6 +3,7 @@
 
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.zst";
+    codex-cli-nix.url = "github:sadjow/codex-cli-nix";
     antigravity-nix = {
       url = "github:jacopone/antigravity-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -28,6 +29,7 @@
           default = pkgs.mkShell {
             packages = with pkgs; [
               inputs.antigravity-nix.packages.x86_64-linux.google-antigravity-cli
+              inputs.codex-cli-nix.packages.${pkgs.system}.default
               nodejs_22
               pnpm
               vtsls
